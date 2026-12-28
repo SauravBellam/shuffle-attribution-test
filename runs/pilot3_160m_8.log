@@ -1,0 +1,3 @@
+160m n=8: 250 queries, 651 pairs, 0.35s per pair, lr 4.55e-04
+  predicted fall per sequence (nats/token): mean +3.81245, median +0.44129, share positive 0.92, overall sd 11.02415, within-query sd 2.95267
+  within-query sd / mean: Adam-scaled 0.77, plain gradient dot 0.46

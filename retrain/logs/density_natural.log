@@ -1,0 +1,2 @@
+{'size': '70m', 'step': 50000, 'batch': 32, 'tokens': 512, 'burn': 1, 'gap': 0, 'k': 40, 'windows': 1, 'enrich': 0.0, 'cand': 40960, 'lr': 0.0001, 'seed': 1}
+window 0: pool 2560 pieces, 156 queries, 360 pairs (14% of the pool)

@@ -1,0 +1,45 @@
+./core.py:121: RuntimeWarning: divide by zero encountered in matmul
+  M = np.stack([t.std(s) for s in scores]) * t.Y[t.q]; obs = M @ t.Z; rng = np.random.default_rng(seed); hit = np.ones(len(M))
+./core.py:121: RuntimeWarning: overflow encountered in matmul
+  M = np.stack([t.std(s) for s in scores]) * t.Y[t.q]; obs = M @ t.Z; rng = np.random.default_rng(seed); hit = np.ones(len(M))
+./core.py:121: RuntimeWarning: invalid value encountered in matmul
+  M = np.stack([t.std(s) for s in scores]) * t.Y[t.q]; obs = M @ t.Z; rng = np.random.default_rng(seed); hit = np.ones(len(M))
+./core.py:124: RuntimeWarning: divide by zero encountered in matmul
+  o = np.argsort(t.g + rng.random(len(t.g)) * .999); rank[o] = np.arange(len(o)); Z = (rank - start[t.g]) < t.m[t.g]; hit += (M @ Z.astype(float)) >= obs - tol
+./core.py:124: RuntimeWarning: overflow encountered in matmul
+  o = np.argsort(t.g + rng.random(len(t.g)) * .999); rank[o] = np.arange(len(o)); Z = (rank - start[t.g]) < t.m[t.g]; hit += (M @ Z.astype(float)) >= obs - tol
+./core.py:124: RuntimeWarning: invalid value encountered in matmul
+  o = np.argsort(t.g + rng.random(len(t.g)) * .999); rank[o] = np.arange(len(o)); Z = (rank - start[t.g]) < t.m[t.g]; hit += (M @ Z.astype(float)) >= obs - tol
+gate 51000: 16428 of 32829 matched sequences early, z=+0.19
+gate 52000: 16432 of 32763 matched sequences early, z=+0.72
+sd of loss fall 0.185, clipped 0.162; 53557 pairs, 16004 with gradient scores
+
+ALL PAIRS (one-sided p from 10,000 redraws; b in nats/token per within-query sd)
+  shared_text                      b +0.0049 +- 0.0017  p=0.0019
+  bm25                             b +0.0024 +- 0.0017  p=0.0804
+  useless: bm25 of another query   b +0.0011 +- 0.0016  p=0.2369
+  shared_text on placebo outcome   b -0.0023 +- 0.0017  p=0.8993
+  random scores with p<=0.05: 8 of 200
+
+PAIRS WITH GRADIENT SCORES. D = b minus half of b(shared text), paired by query; upper = 98.75% one-sided limit
+  dot          b +0.0019 +- 0.0035  p=0.2916  D -0.0010 +- 0.0038 upper +0.0076  <- no clear verdict
+  adam_0.1     b +0.0020 +- 0.0032  p=0.2761  D -0.0009 +- 0.0036 upper +0.0072
+  adam_1       b +0.0018 +- 0.0033  p=0.2991  D -0.0011 +- 0.0036 upper +0.0070  <- no clear verdict
+  own_fit      b +0.0025 +- 0.0032  p=0.2204  D -0.0005 +- 0.0035 upper +0.0073
+  rep          b +0.0021 +- 0.0029  p=0.2426  D -0.0008 +- 0.0032 upper +0.0063
+  shared_text  b +0.0059 +- 0.0033  p=0.0360  D +0.0029 +- 0.0017 upper +0.0067
+  bm25         b +0.0003 +- 0.0030  p=0.4610  D -0.0026 +- 0.0029 upper +0.0038
+
+REPORTED, NOT PART OF THE MARK. Shared-text length held fixed (labels redrawn within query x length bin 0, 1-7, 8-31, 32)
+  dot          b +0.0027 +- 0.0038  p=0.2301
+  adam_0.1     b +0.0031 +- 0.0035  p=0.1918
+  adam_1       b +0.0029 +- 0.0035  p=0.2129
+  own_fit      b +0.0019 +- 0.0034  p=0.2869
+  rep          b +0.0023 +- 0.0030  p=0.2274
+  bm25         b -0.0010 +- 0.0031  p=0.6185
+per window
+  51000: shared_text +0.0124+-0.0049; bm25 +0.0019+-0.0043; dot +0.0061+-0.0055; adam_1 +0.0054+-0.0052; rep +0.0053+-0.0040; own_fit +0.0033+-0.0045
+  52000: shared_text -0.0002+-0.0045; bm25 -0.0013+-0.0041; dot -0.0022+-0.0044; adam_1 -0.0017+-0.0040; rep -0.0013+-0.0043; own_fit +0.0017+-0.0045
+
+gate True  P1 True  P2 True  P3 False
+RESULT: INCONCLUSIVE

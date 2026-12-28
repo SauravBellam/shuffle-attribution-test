@@ -1,0 +1,30 @@
+n=4 50k->51k, noise sd 0.287
+   steps 0-679 (3 blocks of 40)    8458 pairs  slope +0.0001 +- 0.0034  z=+0.0
+   last 40                         2814 pairs  slope +0.0297 +- 0.0056  z=+5.3
+     40-31 before the end           708 pairs  slope +0.0301 +- 0.0108  z=+2.8
+     30-21                          694 pairs  slope +0.0115 +- 0.0109  z=+1.0
+     20-11                          699 pairs  slope +0.0487 +- 0.0110  z=+4.4
+     last 10                        713 pairs  slope +0.0221 +- 0.0107  z=+2.1
+n=4 51k->52k, noise sd 0.289
+   steps 0-679 (3 blocks of 40)    8420 pairs  slope +0.0007 +- 0.0035  z=+0.2
+   last 40                         2886 pairs  slope +0.0187 +- 0.0055  z=+3.4
+     40-31 before the end           701 pairs  slope +0.0072 +- 0.0110  z=+0.7
+     30-21                          726 pairs  slope +0.0143 +- 0.0108  z=+1.3
+     20-11                          763 pairs  slope +0.0265 +- 0.0105  z=+2.5
+     last 10                        696 pairs  slope +0.0224 +- 0.0110  z=+2.0
+   randomisation test, last 40 steps against 160 later steps: z=+4.8, one-sided p=0.0002
+n=8 50k->51k, noise sd 0.196
+   steps 0-679 (3 blocks of 40)    7423 pairs  slope +0.0030 +- 0.0025  z=+1.2
+   last 40                         2448 pairs  slope +0.0274 +- 0.0041  z=+6.7
+     40-31 before the end           579 pairs  slope +0.0245 +- 0.0082  z=+3.0
+     30-21                          633 pairs  slope +0.0224 +- 0.0078  z=+2.9
+     20-11                          617 pairs  slope +0.0385 +- 0.0079  z=+4.8
+     last 10                        619 pairs  slope +0.0188 +- 0.0079  z=+2.4
+n=8 51k->52k, noise sd 0.198
+   steps 0-679 (3 blocks of 40)    7710 pairs  slope +0.0095 +- 0.0025  z=+3.8
+   last 40                         2573 pairs  slope +0.0421 +- 0.0040  z=+10.6
+     40-31 before the end           647 pairs  slope +0.0338 +- 0.0079  z=+4.3
+     30-21                          638 pairs  slope +0.0401 +- 0.0078  z=+5.1
+     20-11                          658 pairs  slope +0.0521 +- 0.0078  z=+6.7
+     last 10                        630 pairs  slope +0.0372 +- 0.0080  z=+4.7
+   randomisation test, last 40 steps against 160 later steps: z=+7.7, one-sided p=0.0002

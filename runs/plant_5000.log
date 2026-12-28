@@ -1,0 +1,49 @@
+./core.py:121: RuntimeWarning: divide by zero encountered in matmul
+  M = np.stack([t.std(s) for s in scores]) * t.Y[t.q]; obs = M @ t.Z; rng = np.random.default_rng(seed); hit = np.ones(len(M))
+./core.py:121: RuntimeWarning: overflow encountered in matmul
+  M = np.stack([t.std(s) for s in scores]) * t.Y[t.q]; obs = M @ t.Z; rng = np.random.default_rng(seed); hit = np.ones(len(M))
+./core.py:121: RuntimeWarning: invalid value encountered in matmul
+  M = np.stack([t.std(s) for s in scores]) * t.Y[t.q]; obs = M @ t.Z; rng = np.random.default_rng(seed); hit = np.ones(len(M))
+./core.py:124: RuntimeWarning: divide by zero encountered in matmul
+  o = np.argsort(t.g + rng.random(len(t.g)) * .999); rank[o] = np.arange(len(o)); Z = (rank - start[t.g]) < t.m[t.g]; hit += (M @ Z.astype(float)) >= obs - tol
+./core.py:124: RuntimeWarning: overflow encountered in matmul
+  o = np.argsort(t.g + rng.random(len(t.g)) * .999); rank[o] = np.arange(len(o)); Z = (rank - start[t.g]) < t.m[t.g]; hit += (M @ Z.astype(float)) >= obs - tol
+./core.py:124: RuntimeWarning: invalid value encountered in matmul
+  o = np.argsort(t.g + rng.random(len(t.g)) * .999); rank[o] = np.arange(len(o)); Z = (rank - start[t.g]) < t.m[t.g]; hit += (M @ Z.astype(float)) >= obs - tol
+4682 queries 16004 pairs
+
+plant: random latent effect, unrelated to any real score; largest gap between z-based and permutation p in 12 checks: 0.023
+   correct                                        passes at 5%: 1.000   at 1%: 1.000
+   correct + noise (corr about 0.5)               passes at 5%: 0.988   at 1%: 0.942
+   shared_text                                    passes at 5%: 0.048   at 1%: 0.011
+   bm25                                           passes at 5%: 0.055   at 1%: 0.013
+   relevance x own fit (bm25 x exp(-own loss))    passes at 5%: 0.049   at 1%: 0.010
+   own fit                                        passes at 5%: 0.047   at 1%: 0.010
+   random                                         passes at 5%: 0.046   at 1%: 0.008
+
+plant: effect grows with real shared text; largest gap between z-based and permutation p in 12 checks: 0.023
+   correct                                        passes at 5%: 0.366   at 1%: 0.145
+   correct + noise (corr about 0.5)               passes at 5%: 0.055   at 1%: 0.011
+   shared_text                                    passes at 5%: 0.545   at 1%: 0.289
+   bm25                                           passes at 5%: 0.126   at 1%: 0.032
+   relevance x own fit (bm25 x exp(-own loss))    passes at 5%: 0.086   at 1%: 0.020
+   own fit                                        passes at 5%: 0.065   at 1%: 0.014
+   random                                         passes at 5%: 0.049   at 1%: 0.010
+
+plant: same effect for every related sequence; largest gap between z-based and permutation p in 12 checks: 0.027
+   correct                                        passes at 5%: 0.047   at 1%: 0.009
+   correct + noise (corr about 0.5)               passes at 5%: 0.048   at 1%: 0.010
+   shared_text                                    passes at 5%: 0.058   at 1%: 0.011
+   bm25                                           passes at 5%: 0.051   at 1%: 0.012
+   relevance x own fit (bm25 x exp(-own loss))    passes at 5%: 0.047   at 1%: 0.010
+   own fit                                        passes at 5%: 0.048   at 1%: 0.010
+   random                                         passes at 5%: 0.058   at 1%: 0.012
+
+plant: no effect; largest gap between z-based and permutation p in 12 checks: 0.027
+   correct                                        passes at 5%: 0.049   at 1%: 0.010
+   correct + noise (corr about 0.5)               passes at 5%: 0.060   at 1%: 0.013
+   shared_text                                    passes at 5%: 0.045   at 1%: 0.008
+   bm25                                           passes at 5%: 0.046   at 1%: 0.010
+   relevance x own fit (bm25 x exp(-own loss))    passes at 5%: 0.052   at 1%: 0.013
+   own fit                                        passes at 5%: 0.052   at 1%: 0.014
+   random                                         passes at 5%: 0.052   at 1%: 0.008

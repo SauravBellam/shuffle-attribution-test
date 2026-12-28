@@ -1,0 +1,4 @@
+one-window error of a gradient b from the dry run: 0.0033 to 0.0035 on 16,004 pairs, scaled to 26,780: [0.0026, 0.0027]
+gradient score 'passes' at true b = 0.0018, 0.0025, 0.005: [0.7, 0.95, 1.0]
+useless gradient score 'weaker', shared-text b fixed at 0.0049: 0.87 ; averaged over 0.0049 +- 0.0017: 0.77
+gate holds by chance in all 16 windows: 0.958 ; with P2 (0.974): 0.933

@@ -1,0 +1,27 @@
+steps -40 to -36 from the checkpoint: +0.0005 +- 0.0028
+steps -35 to -31 from the checkpoint: +0.0024 +- 0.0028
+steps -30 to -26 from the checkpoint: +0.0025 +- 0.0028
+steps -25 to -21 from the checkpoint: +0.0084 +- 0.0028
+steps -20 to -16 from the checkpoint: +0.0103 +- 0.0028
+steps -15 to -11 from the checkpoint: +0.0071 +- 0.0029
+steps -10 to -6 from the checkpoint: +0.0076 +- 0.0028
+steps -5 to -1 from the checkpoint: +0.0030 +- 0.0029
+steps +0 to +4 from the checkpoint: -0.0108 +- 0.0029
+steps +5 to +9 from the checkpoint: -0.0105 +- 0.0029
+steps +10 to +14 from the checkpoint: -0.0075 +- 0.0029
+steps +15 to +19 from the checkpoint: -0.0083 +- 0.0028
+steps +20 to +24 from the checkpoint: -0.0081 +- 0.0029
+steps +25 to +29 from the checkpoint: -0.0061 +- 0.0028
+steps +30 to +34 from the checkpoint: -0.0068 +- 0.0028
+steps +35 to +39 from the checkpoint: -0.0047 +- 0.0029
+early 40: +0.0052 +- 0.0011
+last 10 early: +0.0053 +- 0.0021
+first 5 late: -0.0108 +- 0.0029
+first 10 late: -0.0107 +- 0.0021
+late 11-40: -0.0069 +- 0.0012
+
+True boundary s steps after the assumed one: mean z of a perfect score, and false-pass rate at 5% of a random score (2000 runs)
+  s= 0: z  14.7   false passes 0.052
+  s= 5: z  12.7   false passes 0.052
+  s=10: z  10.7   false passes 0.041
+  s=20: z   7.0   false passes 0.043

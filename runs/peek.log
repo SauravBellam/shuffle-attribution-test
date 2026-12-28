@@ -1,0 +1,16 @@
+51000 mean query loss 0.836, sd of clean fall 0.162, pairs 26779, after centring 18043; effect of one related sequence being early +0.0139 +- 0.0020
+   share of pairs by shared length 0/1-7/8-31/32: [0.452 0.437 0.078 0.034]
+   shared_text: b +0.0062 +- 0.0025
+   bm25: b +0.0029 +- 0.0023
+   simple s.e. formula 2 sd/sqrt(pairs - queries) = 0.0024
+   queries with 2-2 related: 4301, effect +0.0174 +- 0.0037, sd 0.170, loss 0.91
+   queries with 3-4 related: 3089, effect +0.0168 +- 0.0031, sd 0.158, loss 0.80
+   queries with 5-8 related: 1346, effect +0.0062 +- 0.0033, sd 0.145, loss 0.69
+52000 mean query loss 0.838, sd of clean fall 0.162, pairs 26778, after centring 18017; effect of one related sequence being early +0.0121 +- 0.0019
+   share of pairs by shared length 0/1-7/8-31/32: [0.446 0.436 0.083 0.036]
+   shared_text: b +0.0036 +- 0.0023
+   bm25: b +0.0018 +- 0.0024
+   simple s.e. formula 2 sd/sqrt(pairs - queries) = 0.0024
+   queries with 2-2 related: 4359, effect +0.0250 +- 0.0037, sd 0.172, loss 0.93
+   queries with 3-4 related: 3062, effect +0.0088 +- 0.0032, sd 0.155, loss 0.77
+   queries with 5-8 related: 1340, effect +0.0021 +- 0.0031, sd 0.145, loss 0.70

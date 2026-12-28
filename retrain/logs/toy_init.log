@@ -1,0 +1,2 @@
+{'size': 'tiny', 'c1': [12000, 12040], 'k': 8, 'batch': 16, 'gap': 16, 'micro': 8, 'start': 11960, 'seed': 1, 'wd': 0.1, 'clip': 1.0, 'save': 20, 'amp': 1}
+0 files to fetch, 0.0 GB

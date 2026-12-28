@@ -1,0 +1,9 @@
+training tiny from step 11960 to 12040 on mps, mixed precision False
+step 11963 loss 10.851; 1.67 s per step
+step 11980 loss 9.591; 1.15 s per step
+window 0: 43 pairs scored at step 11984 in 2s
+step 12000 loss 8.654; 1.16 s per step
+step 12020 loss 8.060; 1.12 s per step
+window 1: 32 pairs scored at step 12024 in 1s
+step 12040 loss 8.012; 1.11 s per step
+done

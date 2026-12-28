@@ -1,0 +1,5 @@
+shared_text  b +0.0014  exact-variance z +2.348  one-sided p 9.45e-03
+bm25         b +0.0008  exact-variance z +1.472  one-sided p 7.05e-02
+dot          b +0.0043  exact-variance z +6.633  one-sided p 1.64e-11
+adam_1       b +0.0053  exact-variance z +7.846  one-sided p 2.15e-15
+seed 0 draws 2000 hits {'shared_text': 21, 'dot': 0, 'adam_1': 0}

@@ -1,0 +1,19 @@
+118 pairs, 43 queries, 2 windows; shuffle 0 = the run itself, shuffles 1 to 6 = retrainings
+sd of loss fall 0.125; one more related piece trained on is worth +0.0222 nats/token (all shuffles, within query)
+
+b in nats/token per within-query sd of the score. 'retrained': shuffles 1 and up together, count early held fixed.
+'z' = (run - retrained) / combined error. 'sd' and 'err' compare the spread of b over all shuffles with the error the test states.
+
+score            the run alone: b       p        retrained: b      z      sd     err  p<=.05  r fixed     usual check
+shared_text  -0.0099 +- 0.0086  0.7026 +0.0053 +- 0.0028  -1.68  0.0121  0.0128    0.00   +0.078 +0.387 +- 0.075
+bm25         -0.0370 +- 0.0285  0.9122 +0.0014 +- 0.0094  -1.28  0.0479  0.0293    0.14   +0.009 +0.425 +- 0.055
+dot          +0.0074 +- 0.0173  0.3713 +0.0167 +- 0.0085  -0.48  0.0249  0.0202    0.00   +0.312 +0.395 +- 0.056
+adam         -0.0239 +- 0.0317  0.6347 +0.0145 +- 0.0106  -1.15  0.0342  0.0253    0.00   +0.193 +0.411 +- 0.060
+out_layer    -0.0193 +- 0.0209  0.7944 +0.0162 +- 0.0113  -1.49  0.0365  0.0254    0.14   +0.234 +0.284 +- 0.066
+out_str      -0.0031 +- 0.0207  0.5669 +0.0168 +- 0.0076  -0.90  0.0345  0.0228    0.00   +0.204 +0.450 +- 0.054
+own_fit      -0.0449 +- 0.0275  0.9741 +0.0027 +- 0.0045  -1.71  0.0309  0.0222    0.00   +0.004 -0.406 +- 0.054
+rep          -0.0111 +- 0.0145  0.7665 +0.0000 +- 0.0037  -0.75  0.0205  0.0169    0.00   -0.010 +0.405 +- 0.053
+related only             cannot pass: constant within a query                                         +0.429 +- 0.053
+
+should be 0.05: random scores with p <= 0.05: 0.050 of 140; placebo outcome (fall before the pool), shared_text and adam: 0.071 of 14
+'usual check' is over 43 queries and 7 shuffles, and counts as success that more related pieces help; 'r fixed' does not.

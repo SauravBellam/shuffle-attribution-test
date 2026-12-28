@@ -1,0 +1,41 @@
+24 Dec 22:32:31 start fetch
+24 Dec 22:48:58 end fetch exit 0
+24 Dec 22:48:58 start prep
+24 Dec 22:52:10 end prep exit 0
+24 Dec 22:52:10 start loss
+24 Dec 23:10:15 end loss exit 0
+24 Dec 23:10:15 start grad_12000
+25 Dec 00:00:33 end grad_12000 exit 0
+25 Dec 00:00:33 start grad_16000
+25 Dec 00:50:41 end grad_16000 exit 0
+25 Dec 00:50:41 start grad_20000
+25 Dec 01:41:49 end grad_20000 exit 0
+25 Dec 01:41:49 start grad_24000
+25 Dec 02:31:18 end grad_24000 exit 0
+25 Dec 02:31:18 start grad_28000
+25 Dec 03:19:43 end grad_28000 exit 0
+25 Dec 03:19:43 start grad_34000
+25 Dec 04:06:41 end grad_34000 exit 0
+25 Dec 04:06:41 start grad_40000
+25 Dec 04:51:15 end grad_40000 exit 0
+25 Dec 04:51:15 start grad_45000
+25 Dec 05:35:39 end grad_45000 exit 0
+25 Dec 05:35:39 start grad_56000
+25 Dec 06:21:12 end grad_56000 exit 0
+25 Dec 06:21:12 start grad_60000
+25 Dec 07:05:43 end grad_60000 exit 0
+25 Dec 07:05:43 start grad_66000
+25 Dec 07:50:19 end grad_66000 exit 0
+25 Dec 07:50:19 start grad_72000
+25 Dec 08:35:04 end grad_72000 exit 0
+25 Dec 08:35:04 start grad_76000
+25 Dec 09:19:26 end grad_76000 exit 0
+25 Dec 09:19:26 start grad_80000
+25 Dec 10:04:21 end grad_80000 exit 0
+25 Dec 10:04:21 start grad_86000
+25 Dec 10:49:31 end grad_86000 exit 0
+25 Dec 10:49:31 start grad_92000
+25 Dec 11:34:51 end grad_92000 exit 0
+25 Dec 11:34:51 start analyse
+25 Dec 11:41:28 end analyse exit 0
+25 Dec 11:41:28 ALL DONE

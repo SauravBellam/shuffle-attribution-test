@@ -1,0 +1,7 @@
+score                                                test 1   test 2
+correct (exact first-order influence)                0.848    0.658
+relevance only (shares the query word)               0.827    0.000
+relevance x own fit (useless ranking)                0.718    0.060
+own fit on zero-effect documents only (useless)      0.053    0.000
+correct with the sign flipped                        0.000    0.000
+correct score, but training has no effect at all     0.042    0.032

@@ -1,0 +1,90 @@
+./power.py:11: RuntimeWarning: divide by zero encountered in matmul
+  if test==1: return ((s*(Z-.5)).sum(1)*Y).sum()/np.sqrt((s**2).sum(1)/4@Y**2)
+./power.py:11: RuntimeWarning: overflow encountered in matmul
+  if test==1: return ((s*(Z-.5)).sum(1)*Y).sum()/np.sqrt((s**2).sum(1)/4@Y**2)
+./power.py:11: RuntimeWarning: invalid value encountered in matmul
+  if test==1: return ((s*(Z-.5)).sum(1)*Y).sum()/np.sqrt((s**2).sum(1)/4@Y**2)
+./power.py:13: RuntimeWarning: divide by zero encountered in matmul
+  return ((c*Z).sum(1)*Y).sum()/np.sqrt(v@Y**2)
+./power.py:13: RuntimeWarning: overflow encountered in matmul
+  return ((c*Z).sum(1)*Y).sum()/np.sqrt(v@Y**2)
+./power.py:13: RuntimeWarning: invalid value encountered in matmul
+  return ((c*Z).sum(1)*Y).sum()/np.sqrt(v@Y**2)
+slope 0.0274 nats per sequence, noise sd 0.196, ratio 0.1398
+  k  cv  rho | test 1 queries | test 2 queries  (pairs)
+  2  1   1   |          332   |         1321   (2642)
+  2  1   0.5 |          582   |         5248   (10496)
+  2  1   0.2 |          917   |        31377   (62755)
+  2  1   0.1 |         1071   |       119768   (239535)
+  2  0.5 0.5 |          636   |        20712   (41424)
+  4  1   1   |          171   |          443   (1773)
+  4  1   0.5 |          299   |         1783   (7133)
+  4  1   0.2 |          468   |        11220   (44880)
+  4  1   0.1 |          553   |        44407   (177626)
+  4  0.5 0.5 |          324   |         6945   (27779)
+  8  1   1   |           90   |          200   (1601)
+  8  1   0.5 |          159   |          809   (6475)
+  8  1   0.2 |          246   |         4893   (39146)
+  8  1   0.1 |          294   |        18788   (150302)
+  8  0.5 0.5 |          166   |         3042   (24333)
+check: at 449 queries (k=4, cv=1, rho=1) test 2 passes in 0.76 of runs; with rho=0, 0.05
+./power.py:11: RuntimeWarning: divide by zero encountered in matmul
+  if test==1: return ((s*(Z-.5)).sum(1)*Y).sum()/np.sqrt((s**2).sum(1)/4@Y**2)
+./power.py:11: RuntimeWarning: overflow encountered in matmul
+  if test==1: return ((s*(Z-.5)).sum(1)*Y).sum()/np.sqrt((s**2).sum(1)/4@Y**2)
+./power.py:11: RuntimeWarning: invalid value encountered in matmul
+  if test==1: return ((s*(Z-.5)).sum(1)*Y).sum()/np.sqrt((s**2).sum(1)/4@Y**2)
+./power.py:13: RuntimeWarning: divide by zero encountered in matmul
+  return ((c*Z).sum(1)*Y).sum()/np.sqrt(v@Y**2)
+./power.py:13: RuntimeWarning: overflow encountered in matmul
+  return ((c*Z).sum(1)*Y).sum()/np.sqrt(v@Y**2)
+./power.py:13: RuntimeWarning: invalid value encountered in matmul
+  return ((c*Z).sum(1)*Y).sum()/np.sqrt(v@Y**2)
+slope 0.0297 nats per sequence, noise sd 0.287, ratio 0.1035
+  k  cv  rho | test 1 queries | test 2 queries  (pairs)
+  2  1   1   |          593   |         2372   (4745)
+  2  1   0.5 |         1045   |         9505   (19009)
+  2  1   0.2 |         1658   |        56322   (112644)
+  2  1   0.1 |         1925   |       209868   (419736)
+  2  0.5 0.5 |         1152   |        37911   (75823)
+  4  1   1   |          302   |          786   (3144)
+  4  1   0.5 |          529   |         3193   (12771)
+  4  1   0.2 |          833   |        20123   (80494)
+  4  1   0.1 |          982   |        79638   (318552)
+  4  0.5 0.5 |          584   |        12605   (50422)
+  8  1   1   |          155   |          347   (2775)
+  8  1   0.5 |          276   |         1412   (11299)
+  8  1   0.2 |          427   |         8478   (67827)
+  8  1   0.1 |          511   |        32183   (257463)
+  8  0.5 0.5 |          295   |         5434   (43475)
+check: at 799 queries (k=4, cv=1, rho=1) test 2 passes in 0.82 of runs; with rho=0, 0.04
+./power.py:11: RuntimeWarning: divide by zero encountered in matmul
+  if test==1: return ((s*(Z-.5)).sum(1)*Y).sum()/np.sqrt((s**2).sum(1)/4@Y**2)
+./power.py:11: RuntimeWarning: overflow encountered in matmul
+  if test==1: return ((s*(Z-.5)).sum(1)*Y).sum()/np.sqrt((s**2).sum(1)/4@Y**2)
+./power.py:11: RuntimeWarning: invalid value encountered in matmul
+  if test==1: return ((s*(Z-.5)).sum(1)*Y).sum()/np.sqrt((s**2).sum(1)/4@Y**2)
+./power.py:13: RuntimeWarning: divide by zero encountered in matmul
+  return ((c*Z).sum(1)*Y).sum()/np.sqrt(v@Y**2)
+./power.py:13: RuntimeWarning: overflow encountered in matmul
+  return ((c*Z).sum(1)*Y).sum()/np.sqrt(v@Y**2)
+./power.py:13: RuntimeWarning: invalid value encountered in matmul
+  return ((c*Z).sum(1)*Y).sum()/np.sqrt(v@Y**2)
+slope 0.0149 nats per sequence, noise sd 0.196, ratio 0.0760
+  k  cv  rho | test 1 queries | test 2 queries  (pairs)
+  2  1   1   |         1085   |         4361   (8721)
+  2  1   0.5 |         1919   |        17586   (35171)
+  2  1   0.2 |         3065   |       102767   (205534)
+  2  1   0.1 |         3533   |       370539   (741078)
+  2  0.5 0.5 |         2125   |        70709   (141419)
+  4  1   1   |          549   |         1430   (5721)
+  4  1   0.5 |          964   |         5870   (23480)
+  4  1   0.2 |         1525   |        37050   (148202)
+  4  1   0.1 |         1788   |       146589   (586355)
+  4  0.5 0.5 |         1076   |        23358   (93433)
+  8  1   1   |          278   |          623   (4982)
+  8  1   0.5 |          497   |         2553   (20424)
+  8  1   0.2 |          767   |        15164   (121308)
+  8  1   0.1 |          922   |        56659   (453274)
+  8  0.5 0.5 |          539   |         9953   (79623)
+check: at 1462 queries (k=4, cv=1, rho=1) test 2 passes in 0.79 of runs; with rho=0, 0.08

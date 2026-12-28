@@ -1,0 +1,17 @@
+window 0 repeat of shuffle 0: largest gap 9.54e-07 nats, mean 3.01e-07
+window 0 shuffle 0 +8 steps: 17s
+window 0 shuffle 1 +8 steps: 33s
+window 0 shuffle 2 +8 steps: 49s
+window 0 shuffle 3 +8 steps: 66s
+window 0 shuffle 4 +8 steps: 82s
+window 0 shuffle 5 +8 steps: 98s
+window 0 shuffle 6 +8 steps: 115s
+window 1 repeat of shuffle 0: largest gap 9.54e-07 nats, mean 2.38e-07
+window 1 shuffle 0: 10s
+window 1 shuffle 1: 19s
+window 1 shuffle 2: 27s
+window 1 shuffle 3: 35s
+window 1 shuffle 4: 43s
+window 1 shuffle 5: 51s
+window 1 shuffle 6: 59s
+exit 0

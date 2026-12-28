@@ -1,0 +1,26 @@
+tiny, windows c1 = [12000, 12040], outcome read at c1
+75 pairs, 33 queries, 2 windows; shuffle 0 = the run itself, shuffles 1 to 6 = retrainings
+sd of loss fall 0.304; one more related piece trained on is worth +0.0193 nats/token (all shuffles, within query)
+
+b in nats/token per within-query sd of the score. 'retrained': shuffles 1 and up together, count early held fixed.
+'z' = (run - retrained) / combined error. 'sd' and 'err' compare the spread of b over all shuffles with the error the test states.
+
+score            the run alone: b       p        retrained: b      z      sd     err  p<=.05  r fixed     usual check
+shared_text  +0.0392 +- 0.0403  0.3203 +0.0070 +- 0.0055  +0.79  0.1217  0.0525    0.14   +0.134 +0.476 +- 0.084
+bm25         +0.0334 +- 0.0261  0.1689 +0.0065 +- 0.0035  +1.02  0.0546  0.0457    0.29   +0.153 +0.456 +- 0.052
+dot          +0.0181 +- 0.0373  0.3113 +0.0055 +- 0.0044  +0.34  0.0289  0.0405    0.00   +0.072 +0.455 +- 0.052
+adam         -0.0111 +- 0.0265  0.6667 +0.0099 +- 0.0038  -0.79  0.0293  0.0284    0.00   +0.155 +0.462 +- 0.052
+out_layer    +0.0082 +- 0.0374  0.4088 +0.0041 +- 0.0040  +0.11  0.0314  0.0420    0.00   +0.032 +0.460 +- 0.051
+out_str      -0.0030 +- 0.0314  0.5122 +0.0018 +- 0.0023  -0.15  0.0469  0.0407    0.14   +0.063 +0.442 +- 0.054
+own_fit      -0.0573 +- 0.0341  0.9140 +0.0040 +- 0.0046  -1.78  0.0453  0.0489    0.00   +0.083 -0.412 +- 0.053
+rep          -0.0739 +- 0.0458  0.8916 +0.0019 +- 0.0026  -1.65  0.0472  0.0474    0.00   +0.080 +0.454 +- 0.061
+related only             cannot pass: constant within a query                                         +0.454 +- 0.052
+
+should be 0.05: random scores with p <= 0.05: 0.086 of 140; placebo outcome (fall before the pool), shared_text and adam: 0.071 of 14
+
+Tests of PLAN.md on these windows (five real scores: shared_text, bm25, dot, adam, out_str)
+T2 run against retraining, largest |z| 1.02 (bm25); needs at most 3: holds
+T3 spread over shuffles / stated error: shared_text 2.32, bm25 1.19, dot 0.71, adam 1.03, out_str 1.15; needs 0.8 to 1.25: FAILS
+T4 rank correlation of the 8 scores, run against retraining: +0.52; needs at least 0.8, and no score with retrained b <= 0 passing at 0.01 (found: none): FAILS
+T5 random scores and placebo with p <= 0.05: 0.084 of 154; needs 0.04 to 0.06: FAILS
+'usual check' is over 33 queries and 7 shuffles, and counts as success that more related pieces help; 'r fixed' does not.

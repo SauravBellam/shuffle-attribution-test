@@ -1,0 +1,23 @@
+160m 50000 107s
+160m 51000 226s
+160m 52000 354s
+./pilot2_eval.py:23: RuntimeWarning: divide by zero encountered in matmul
+  x=np.bincount(q,2*lb-1,N)/2; return x@yy/(x@x),x
+./pilot2_eval.py:23: RuntimeWarning: overflow encountered in matmul
+  x=np.bincount(q,2*lb-1,N)/2; return x@yy/(x@x),x
+./pilot2_eval.py:23: RuntimeWarning: invalid value encountered in matmul
+  x=np.bincount(q,2*lb-1,N)/2; return x@yy/(x@x),x
+./pilot2_eval.py:29: RuntimeWarning: divide by zero encountered in matmul
+  m=(d>=lo_)&(d<hi_); x=np.bincount(q[m],minlength=N).astype(float); x-=x.mean(); print(f"      exposed at {t}: slope {x@yw/(x@x):+.4f} +- {yw.std()/(x@x)**.5:.4f}")
+./pilot2_eval.py:29: RuntimeWarning: overflow encountered in matmul
+  m=(d>=lo_)&(d<hi_); x=np.bincount(q[m],minlength=N).astype(float); x-=x.mean(); print(f"      exposed at {t}: slope {x@yw/(x@x):+.4f} +- {yw.std()/(x@x)**.5:.4f}")
+./pilot2_eval.py:29: RuntimeWarning: invalid value encountered in matmul
+  m=(d>=lo_)&(d<hi_); x=np.bincount(q[m],minlength=N).astype(float); x-=x.mean(); print(f"      exposed at {t}: slope {x@yw/(x@x):+.4f} +- {yw.std()/(x@x)**.5:.4f}")
+
+160m n=4: 12000 queries, mean n-gram loss [2.753 2.751 2.751]
+  50k->51k: sd of loss fall 0.306 (clipped 0.287); slope per sequence +0.0081, null sd 0.0038, z=+2.2, one-sided p=0.0140; slope/sd=+0.0284; queries for 80% power at this slope 16003
+      exposed at steps 0-39: slope +0.0030 +- 0.0056
+      exposed at 320-359: slope -0.0053 +- 0.0055
+      exposed at 640-679: slope +0.0028 +- 0.0056
+      exposed at 960-999: slope +0.0297 +- 0.0056
+  51k->52k: sd of loss fall 0.309 (clipped 0.289); slope per sequence -0.0110, null sd 0.0038, z=-2.9, one-sided p=0.0045; slope/sd=-0.0379; queries for 80% power at this slope 8866

@@ -1,0 +1,4 @@
+n=4: distinct matched sequences 21809, in window 1 0.5006, z=+0.2; by chunk [2718 2770 2711 2718 2738 2631 2742 2781], chi2(7)=5.4
+n=8: distinct matched sequences 18985, in window 1 0.4897, z=-2.8; by chunk [2353 2278 2352 2314 2431 2410 2428 2419], chi2(7)=9.8
+n=16: distinct matched sequences 10226, in window 1 0.5002, z=+0.0; by chunk [1308 1267 1285 1255 1318 1210 1268 1315], chi2(7)=7.3
+one window: 28496 candidate strings -> 8848 disjoint queries, 27024 pairs, pairs minus queries 18176
